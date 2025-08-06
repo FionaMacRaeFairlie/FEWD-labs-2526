@@ -5,6 +5,10 @@ const MenuCategoryRow=({ category }) =>{
         {category}
       </th>
     </tr>
+    
+    // <div>
+    //   <h4 style={{ margin: '10px' }}>{category}</h4>
+    // </div>
 
   );
 }
